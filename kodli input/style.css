@@ -1,0 +1,50 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(145deg, purple, blue, cyan);
+    background-repeat: no-repeat;
+}
+
+.All {
+    max-width: 1520px;
+    margin: 0 auto;
+    background: linear-gradient(145deg, purple, blue, cyan);
+}
+
+.alls {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.myform {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+    color: #fff;
+    width: 600px;
+    height: 600px;
+    border: 1px solid red;
+}
+
+input {
+    border-radius: 7px;
+    height: 30px;
+    padding: 5px;
+}
+
+.subbtn {
+    width: 170px;
+    height: 30px;
+    color: #fff;
+    border-radius: 7px;
+    background-color: orangered;
+}
